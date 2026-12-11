@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ananya Beauty Studio - sample shop site</title>
+<meta name="description" content="Hair, skin and nails for women, done by a small team you get to know. Message us on WhatsApp to book a chair.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #251f21;
+  --ink-2: #585254;
+  --hairline: #e6e3e1;
+  --teal: #2f6f60;
+  --sand: #f4efec;
+  --page: #ffffff;
+  --serif: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html { background: var(--sand); -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--sand); color: var(--ink); font-family: var(--sans); font-size: 16px; line-height: 1.6; }
+.sheet { background: var(--page); max-width: 760px; margin: 0 auto; padding: 28px 20px 44px; }
+@media (min-width: 768px) {
+  .sheet { margin: 44px auto; padding: 56px 56px 64px; border-radius: 24px; box-shadow: 0 18px 50px rgba(37, 31, 33, 0.08); }
+}
+h1 { font-family: var(--serif); font-weight: 400; font-size: 34px; line-height: 1.14; letter-spacing: -0.02em; margin: 0 0 10px; }
+@media (min-width: 768px) { h1 { font-size: 42px; } }
+.fact { margin: 0 0 18px; color: var(--teal); font-size: 14px; font-weight: 500; }
+.intro { margin: 0 0 26px; font-size: 17px; line-height: 1.55; }
+figure { margin: 0; }
+img { display: block; width: 100%; height: auto; border-radius: 16px; }
+.hero img { aspect-ratio: 3 / 2; object-fit: cover; object-position: 50% 45%; }
+.thumbs { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 10px; }
+.thumbs img { aspect-ratio: 4 / 3; object-fit: cover; }
+.caption { margin: 10px 0 0; font-size: 13px; color: var(--ink-2); }
+.note { background: var(--sand); border-radius: 14px; padding: 16px 18px; margin: 26px 0 0; font-size: 14.5px; line-height: 1.55; }
+.note strong { display: block; font-size: 13.5px; font-weight: 600; margin-bottom: 4px; }
+section { margin-top: 34px; }
+h2 { font-family: var(--serif); font-weight: 400; font-size: 23px; letter-spacing: -0.01em; margin: 0 0 12px; }
+@media (min-width: 768px) { h2 { font-size: 26px; } }
+dl.facts { margin: 0; }
+dl.facts > div { padding: 13px 0; border-top: 1px solid var(--hairline); }
+dl.facts > div:last-child { border-bottom: 1px solid var(--hairline); }
+dl.facts dt { font-size: 13px; color: var(--ink-2); margin: 0 0 2px; }
+dl.facts dd { margin: 0; font-weight: 500; }
+@media (min-width: 600px) {
+  dl.facts > div { display: flex; justify-content: space-between; align-items: baseline; gap: 20px; }
+  dl.facts dt { margin: 0; max-width: 42%; }
+  dl.facts dd { text-align: right; }
+}
+ul.prices { list-style: none; margin: 0; padding: 0; }
+ul.prices li { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 12px 0; border-top: 1px solid var(--hairline); font-weight: 500; }
+ul.prices li:last-child { border-bottom: 1px solid var(--hairline); }
+ul.prices .amt { color: var(--teal); white-space: nowrap; font-variant-numeric: tabular-nums; }
+ol.steps { margin: 0; padding-left: 22px; }
+ol.steps li { margin-bottom: 10px; padding-left: 4px; }
+ol.steps li::marker { color: var(--ink-2); }
+a { color: var(--teal); text-underline-offset: 3px; }
+footer { margin-top: 36px; padding-top: 18px; border-top: 1px solid var(--hairline); color: var(--ink-2); font-size: 13.5px; }
+</style>
+</head>
+<body>
+<main class="sheet">
+  <header>
+    <h1>Ananya Beauty Studio</h1>
+    <p class="fact">T. Nagar, Chennai · 10 am to 8 pm, closed Tuesdays</p>
+    <p class="intro">Hair, skin and nails for women, done by a small team you get to know. Message us on WhatsApp to book a chair.</p>
+  </header>
+
+  <figure class="hero"><img src="interior.jpg" alt="Three styling chairs facing tall mirrors in a bright studio" width="1400" height="933"></figure>
+  <div class="thumbs">
+    <img src="hair.jpg" alt="A stylist blow-drying long dark hair with a round brush" loading="lazy">
+    <img src="nails.jpg" alt="Hands with a fresh pink manicure resting on a white towel" loading="lazy">
+  </div>
+  <p class="caption">Illustrative photos.</p>
+
+  <aside class="note"><strong>Sample site</strong>Everything on this page is an example. The salon, the address, the prices and the phone number are placeholders. It shows what a website for a neighbourhood salon looks like.</aside>
+
+  <section>
+    <h2>The facts</h2>
+    <dl class="facts">
+      <div><dt>Where</dt><dd>1st Main Road, T. Nagar, Chennai 600017</dd></div>
+      <div><dt>Timings</dt><dd>10 am to 8 pm, closed on Tuesdays</dd></div>
+      <div><dt>Phone and WhatsApp</dt><dd>+91 90000 00000</dd></div>
+      <div><dt>Booking</dt><dd>Message us and we hold the slot for 15 minutes</dd></div>
+      <div><dt>Home service</dt><dd>Bridal and party makeup, within 10 km</dd></div>
+    </dl>
+  </section>
+
+  <section>
+    <h2>The price list</h2>
+    <ul class="prices">
+      <li><span>Haircut and blow dry</span><span class="amt">₹400</span></li>
+      <li><span>Hair colour, full head</span><span class="amt">₹1,800</span></li>
+      <li><span>Hair spa</span><span class="amt">₹700</span></li>
+      <li><span>Fruit facial</span><span class="amt">₹800</span></li>
+      <li><span>Eyebrow threading</span><span class="amt">₹60</span></li>
+      <li><span>Full arms waxing</span><span class="amt">₹350</span></li>
+      <li><span>Manicure</span><span class="amt">₹450</span></li>
+      <li><span>Pedicure</span><span class="amt">₹550</span></li>
+    </ul>
+  </section>
+
+  <aside class="note"><strong>Bridal and party makeup</strong>Bridal package from ₹6,000, with a trial a week before. Party makeup ₹1,500, and we are taking slots for 24 and 31 Dec.</aside>
+
+  <section>
+    <h2>How to book</h2>
+    <ol class="steps">
+      <li>Send a WhatsApp message with the service and the day you want.</li>
+      <li>We reply with the time and the price.</li>
+      <li>Come five minutes early, and tell us if you are running late.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Finding the studio</h2>
+    <p><a href="https://www.google.com/maps/search/?api=1&query=T+Nagar+Chennai">Open the area in Google Maps</a></p>
+  </section>
+
+  <footer>Sample site made 11 Dec 2026. Nothing on this page books an appointment.</footer>
+</main>
+</body>
+</html>
